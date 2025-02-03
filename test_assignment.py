@@ -51,7 +51,8 @@ def test_final_print_error_age():
                     f'Tested using inputs: ["Even", "Stevens", "twenty-seven", 90, 90, 90]\n'
                     f"Expected print output: '{expected_output}'\n"
                     f"Actual print output: '{actual_output}'\n"
-                    "DMACC Student: Please check your try/catch statements to make sure they are properly placed."
+                    "DMACC Student: Please check your try/catch statements to make sure they are properly placed.\n"
+                    "Maybe you forgot to test casting age to an integer?"
                 ) from e
 
 def test_final_print_error_score1():
