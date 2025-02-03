@@ -1,6 +1,6 @@
-# Assignment-Starter-Repo-Template
+# Input Validation with Try Assignment
 
-TODO: Update the above to your repo name
+Module 4 Topic 1 Assignment
 
 ## Instructions for students
 
@@ -9,4 +9,8 @@ TODO: Update the above to your repo name
 
 ### Directions - Copy/Pasted from Canvas
 
-TODO
+Update your average_score.py code from Module 2 (M2 T2) with added input validation using try/except.
+
+Details:
+* Update your existing code to include try/except for each of the user inputs.
+* If the user enters negative numbers or a string for their number inputs, the except path should print an error message.
